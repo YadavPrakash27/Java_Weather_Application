@@ -85,7 +85,7 @@ button:hover {
 }
 
 .jumbotron {
-	background-color: #33cc33; /*#f4511e; /* Orange */
+	background-color: #e23d35; /*#f4511e; /* Orange */
 	color: #ffffff;
 }
 
@@ -112,7 +112,7 @@ button:hover {
 @media only screen and (min-width: 601px) {
 	.tab {
 		border-radius: 10px;
-		background-color: #FFE5CC;
+		background-color: a81b1b;
 		font-weight: bold;
 		font-style: normal;
 		font-size: 20px;
@@ -127,7 +127,7 @@ button:hover {
 @media only screen and (max-width: 600px) {
 	.tab {
 		border-radius: 10px;
-		background-color: #FFE5CC;
+		background-color: a81b1b;
 		font-weight: bold;
 		font-style: normal;
 		font-size: 20px;
